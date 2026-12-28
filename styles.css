@@ -159,3 +159,14 @@ ul {
 .sign-up-2 {
     padding: 8px 24px;
 }
+
+
+/* --FOOTER-- */
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+
+}
