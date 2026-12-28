@@ -122,3 +122,40 @@ ul {
     justify-content: flex-end;
     width: 60%;
 }
+
+/* --SECTION FOUR-- */
+
+#section-4 {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+}
+
+.cta-container {
+    display: flex;
+    width: 70%;
+    height: 40%;
+    padding: 8px 80px;
+    justify-content: space-between;
+
+}
+
+.cta-left {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cta-right {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sign-up-2 {
+    padding: 8px 24px;
+}
