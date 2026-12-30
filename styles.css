@@ -17,7 +17,7 @@ body {
 header {
     /* background-color: #333; */
     /* color: #fff; */
-    height: 60px;
+    height: 80px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -38,6 +38,11 @@ ul {
     display: flex;
     list-style: none;
     gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #f9faf8;
 }
 
 /* Main Sections */
@@ -81,9 +86,11 @@ ul {
 }
 
 .section-one-left button {
-    padding: 8px 24px;
+    padding: 6px 24px;
     background-color: #3882F6;
-    border-radius: 8px;
+    border-radius: 6px;
+    color: #f9faf8;
+    font-weight: bold;
 }
 
 .section-one-right {
@@ -190,13 +197,19 @@ ul {
 
 }
 
+.cta-bg {
+    background-color: #f9faf8;
+}
+
 .cta-container {
     display: flex;
     width: 70%;
     height: 40%;
     padding: 8px 80px;
     justify-content: space-between;
-
+    background-color: #3882F6; 
+    color: #f9faf8;
+    border-radius: 6px;
 }
 
 .cta-left {
@@ -204,6 +217,14 @@ ul {
     display: flex;
     flex-direction: column;
     justify-content: center;
+}
+
+.cta-text {
+    font-size: 18px;
+}
+
+.cta-subtext {
+    font-size: 14px;
 }
 
 .cta-right {
@@ -215,7 +236,13 @@ ul {
 }
 
 .sign-up-2 {
-    padding: 8px 24px;
+    padding: 6px 24px;
+    border-radius: 6px;
+    background-color: #3882F6;
+    border: 2px solid #f9faf8;
+    color: #f9faf8;
+    font-size: 18px;
+    font-weight: bold;
 }
 
 
@@ -225,6 +252,8 @@ ul {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 40px;
-
+    height: 80px;
+    color: #e5e7eb;
+    font-size: 12px;
 }
+
